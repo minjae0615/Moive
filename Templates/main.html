@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <title>메인 페이지</title>
+</head>
+<body>
+    <h1>{{ data.subject.title }}</h1>
+    <p>팀 구성: {{ data.team.member_a.role }} 외</p>
+    <h2>페이지 접근 하이퍼링크</h2>
+    <ul>
+        <li><a href="/subject">작품주제</a></li>
+        <li><a href="/rationale">실용적 근거</a></li>
+        <li><a href="/features">핵심기능</a></li>
+        <li><a href="/environment">구현환경</a></li>
+        <li><a href="/team">팀 구성 및 역할</a></li>
+    </ul>
+    <p>API 확인: <a href="/api/subject">/api/subject</a></p>
+</body>
+</html>

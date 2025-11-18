@@ -1,0 +1,31 @@
+{
+  "subject": {
+    "title": "Mood-Movie: 감정 기반 영화 추천 서비스",
+    "subject": "사용자의 현재 기분을 인식/입력받아, 그에 맞는 영화를 추천하는 웹 어플리케이션.",
+    "goal": "개인의 심리적 상태를 반영한 맞춤형 영화 관람 경험 제공.",
+    "summary": "기분을 읽고, 영화를 잇다."
+  },
+  "rationale": {
+    "problem": "영화 선택 시 감정 상태를 반영하는 추천 서비스 부족.",
+    "necessity": "AI 감정 인식 기술 발전과 개인화 서비스 요구 증대.",
+    "value": "영화 선택 시간 단축 및 감정 만족도 극대화."
+  },
+  "features": {
+    "feature1": "감정 입력: 이모지 또는 텍스트로 현재 기분 선택.",
+    "feature2": "AI 기반 추천: 입력된 감정 분석 후 영화 리스트 제공.",
+    "feature3": "추천 상세 정보: 포스터, 줄거리, 평점 제공.",
+    "feature4": "감정 기록: 감정별 시청 이력 저장 및 분석."
+  },
+  "environment": {
+    "language": "Python 3.x",
+    "framework": "Flask, Jinja2",
+    "database": "SQLite (또는 단순 JSON 파일)",
+    "deployment": "Docker, AWS EC2/ECS",
+    "version_control": "Git, GitHub"
+  },
+  "team": {
+    "member_a": {"role": "PM 및 백엔드 개발", "function": "Flask 라우팅, API 구현, DB 관리"},
+    "member_b": {"role": "프론트엔드 및 UI/UX", "function": "HTML/CSS/JS 구현, 템플릿 디자인"},
+    "cooperation": "GitHub를 통한 협업 및 코드 리뷰"
+  }
+}

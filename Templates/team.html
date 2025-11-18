@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>팀 구성 및 역할 (Team)</title>
+</head>
+<body>
+    <h1>팀 구성 및 역할</h1>
+    
+    <h2>팀원 구성</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>이름</th>
+                <th>역할</th>
+                <th>담당 기능</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>조민재</td>
+                <td>{{ info.member_a.role }}</td>
+                <td>{{ info.member_a.function }}</td>
+            </tr>
+            <tr>
+                <td>조민재</td>
+                <td>{{ info.member_b.role }}</td>
+                <td>{{ info.member_b.function }}</td>
+            </tr>
+            </tbody>
+    </table>
+
+    <h2>협업 방식</h2>
+    <p>{{ info.cooperation }}</p>
+
+    <br>
+    <a href="/main">메인 페이지로 돌아가기</a>
+</body>
+</html>
